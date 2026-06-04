@@ -1,0 +1,33 @@
+{
+  "name": "playwright-ts-cucumber-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:web": "cucumber-js features/web",
+    "test:api": "cucumber-js features/api"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/upama-s/playwright-ts-cucumber-framework.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/upama-s/playwright-ts-cucumber-framework/issues"
+  },
+  "homepage": "https://github.com/upama-s/playwright-ts-cucumber-framework#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.0.0",
+    "@playwright/test": "^1.60.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "axios": "^1.17.0",
+    "dotenv": "^17.4.2"
+  }
+}
