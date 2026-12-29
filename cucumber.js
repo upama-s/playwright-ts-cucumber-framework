@@ -10,6 +10,11 @@ module.exports = {
       'src/steps/**/*.ts',
       'src/hooks/**/*.ts'
     ],
-    requireModule: ['ts-node/register']
+    requireModule: ['ts-node/register'],
+    format: [
+      'progress',
+      'json:reports/cucumber-report.json',
+      'html:reports/cucumber-report.html'
+    ]
   }
 };

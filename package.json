@@ -6,6 +6,7 @@
   "scripts": {
     "test": "cucumber-js",
     "test:web": "cucumber-js features/web",
+    "test:web:report": "node scripts/run-cucumber-report.js",
     "test:api": "cucumber-js features/api"
   },
   "repository": {
